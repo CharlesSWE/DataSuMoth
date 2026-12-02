@@ -2,6 +2,23 @@
 
 > Autor: Charles
 
+## Installation - EN
+
+The objective is to have a clean project installation and run :
+```bash
+git clone git@github.com:CharlesSWE/DataSuMoth.git # clone project with SSH GitHub token
+```
+
+### Dependencies
+
+#### C++ 
+
+
+#### CMake (mandatory)
+
+#### Git
+
+
 ## Compilation - EN
 
 In a bash terminal, in the project dir, run following commands :  

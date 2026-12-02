@@ -1,3 +1,15 @@
+# all retlative position are from the 
 mast:
-  top: 4.5 # m
+  top: 4.5
 
+gopro:
+  lens-spatial-position: # m
+    x: 
+    y:
+    z:
+  lens-angular-position: # rad
+    ax:
+    ay:
+    az:
+
+  
